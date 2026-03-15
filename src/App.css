@@ -12,4 +12,8 @@
     gap: 18px;
   }
 }
+.visited-flages-contener img{
+  width: 120px;
+  margin-right: 10px;
+}
 
